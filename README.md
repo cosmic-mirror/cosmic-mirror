@@ -1,9 +1,9 @@
 # cosmic-mirror ✦
 
-I build small, sharp tools that solve my own annoyances, usually by talking to frontier models until they compile.
+I build small, sharp tools that solve my own annoyances, usually by talking to frontier models until they work.
 
 > **vibe coding** *(noun)*:  
-> The art of having high taste and an ongoing open negotiation with LLMs to ship working software before the mood passes.
+> The art of having high taste, a proper process and an ongoing open negotiation with LLMs to ship working software before the mood passes.
 
 ---
 
